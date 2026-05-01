@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/
+data/chroma_db/
+data/wiki.db
